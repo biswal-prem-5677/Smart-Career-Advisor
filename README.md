@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/Smart-Career-Advisor/main/assets/banner.svg" alt="Smart Career Advisor" width="100%"/></p>
+
 # Smart Career Advisor 
 ### AI-Powered Career Decision Engine (Hackathon Project)
 
